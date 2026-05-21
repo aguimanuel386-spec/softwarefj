@@ -1,0 +1,6 @@
+Error cliente inválido: El nombre del cliente es obligatorio
+Error servicio inválido: La tarifa debe ser positiva
+Reserva inválida: Las horas deben ser mayores a cero
+Error cliente inválido: El nombre del cliente es obligatorio
+Error servicio inválido: La tarifa debe ser positiva
+Reserva inválida: Las horas deben ser mayores a cero
